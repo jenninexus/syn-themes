@@ -8,10 +8,7 @@
 ![Themes](https://img.shields.io/badge/themes-6%20shipped-176079?style=flat-square&labelColor=1a1a2e)
 ![Contrast](https://img.shields.io/badge/contrast-WCAG%20AA-9a3520?style=flat-square&labelColor=1a1a2e)
 
-## Cyberpunk glass for VS Code.
-## Six color themes. Readable neon. Semantic highlighting.
-
-This extension ships **6** dark cyberpunk color themes for VS Code / Cursor — neon glass chrome, tuned terminal ANSI colors, and full semantic highlighting.
+**Six dark neon themes for VS Code and Cursor, with text you can read.**
 
 <!-- Auto-cycles the 6 themes (GitHub README can't do interactive swipe/carousel) -->
 <img src="https://raw.githubusercontent.com/jenninexus/syn-themes/main/assets/media/syn_showcase.gif" alt="Cycle through the six Syn Themes" width="720">
@@ -19,10 +16,10 @@ This extension ships **6** dark cyberpunk color themes for VS Code / Cursor — 
 </div>
 
 - **6 editor themes** under Color Theme → Synagraphic:*
+- Terminal colors tuned for each theme
 - Semantic highlighting for TypeScript, React, Python, Go, Rust, and more
 - WCAG AA contrast on editor text, comments, and line numbers
-- Optional neon glow via `glow.css` for [Custom CSS and JS Loader](https://marketplace.visualstudio.com/items?itemName=be5invis.vscode-custom-css) users
-- Palette hexes are **mirrored from** the house kit — do not author colors here first. Public teaching starter: [theme-designer](https://github.com/jenninexus/theme-designer)
+- Optional neon glow via `extras/glow.css` for [Custom CSS and JS Loader](https://marketplace.visualstudio.com/items?itemName=be5invis.vscode-custom-css) users
 
 ---
 
@@ -69,15 +66,6 @@ Each shipped theme has a matching 6-color accent strip:
 </div>
 
 void-circuit · neon-decay · ghost-protocol · plasma-drift · acid-rain · sg-martian
-
----
-
-## Features
-
-- **6 cyberpunk dark themes** with 100+ color tokens each
-- **Full semantic highlighting** for modern language stacks
-- **Terminal ANSI colors** tuned per theme
-- **Optional glow** via `extras/glow.css`
 
 ---
 
