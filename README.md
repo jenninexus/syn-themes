@@ -1,12 +1,12 @@
 <div align="center">
 
-# Syn Themes
+# Syn Themes ✨
 
-![License](https://img.shields.io/badge/license-source--available-9b5cf6?style=flat-square&labelColor=1a1a2e)
-![VS Code](https://img.shields.io/badge/VS%20Code-Marketplace-63b3ed?style=flat-square&labelColor=0d1117)
-![Open VSX](https://img.shields.io/badge/Open%20VSX-Cursor-42f4c8?style=flat-square&labelColor=0d1117)
-![Themes](https://img.shields.io/badge/themes-6%20shipped-42f4c8?style=flat-square&labelColor=0d1117)
-![Contrast](https://img.shields.io/badge/contrast-WCAG%20AA-ffaa00?style=flat-square&labelColor=0d1117)
+![License](https://img.shields.io/badge/license-source--available-6b3db5?style=flat-square&labelColor=1a1a2e)
+![VS Code](https://img.shields.io/badge/VS%20Code-Marketplace-205697?style=flat-square&labelColor=1a1a2e)
+![Open VSX](https://img.shields.io/badge/Open%20VSX-Cursor-176079?style=flat-square&labelColor=1a1a2e)
+![Themes](https://img.shields.io/badge/themes-6%20shipped-176079?style=flat-square&labelColor=1a1a2e)
+![Contrast](https://img.shields.io/badge/contrast-WCAG%20AA-9a3520?style=flat-square&labelColor=1a1a2e)
 
 ## Cyberpunk glass for VS Code.
 ## Six color themes. Readable neon. Semantic highlighting.
@@ -81,6 +81,17 @@ void-circuit · neon-decay · ghost-protocol · plasma-drift · acid-rain · sg-
 
 ---
 
+## Works well with
+
+| Seed | Together |
+|---|---|
+| [Theme Designer](https://github.com/jenninexus/theme-designer) | Like one of these palettes? Design a light and dark theme for your own brand or website. |
+| [PDF Designer](https://github.com/jenninexus/pdf-designer) | Use matching palettes for résumés and documents. |
+
+See all seven on the [public seed network](https://github.com/jenninexus#public-seed-network). Each one works on its own.
+
+---
+
 ## License
 
 Source-available. Use it, fork it, customize it for yourself — including commercial projects.
@@ -93,10 +104,10 @@ See [LICENSE](LICENSE).
 
 <div align="center">
 
-If these themes make your editor feel alive:
+If you enjoyed this repo: ✨
 
-[Star this repo](https://github.com/jenninexus/syn-themes) · [Rate on Marketplace](https://marketplace.visualstudio.com/items?itemName=jenninexus.synagraphic-themes&ssr=false#review-details) · [Links](https://jenninexus.com/links) · [Patreon](https://www.patreon.com/c/JenniNexus) · [Paypal](https://paypal.me/jenninexus)
+[Star this repo](https://github.com/jenninexus/syn-themes) · [Rate on Marketplace](https://marketplace.visualstudio.com/items?itemName=jenninexus.synagraphic-themes&ssr=false#review-details) · [Links](https://jenninexus.com/links) · [Patreon](https://www.patreon.com/c/JenniNexus) · [PayPal](https://paypal.me/jenninexus)
 
-Published by [Jenni](https://github.com/jenninexus) at [Monofinity Studio](https://github.com/monofinitystudio).
+Made with 💚 by [Jenni](https://github.com/jenninexus) at [Monofinity Studio](https://github.com/monofinitystudio)
 
 </div>
